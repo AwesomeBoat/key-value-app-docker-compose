@@ -1,0 +1,6 @@
+# Dependencies
+node_modules/
+
+# Credentials
+.env.db-key-value
+.env.db-root-creds
